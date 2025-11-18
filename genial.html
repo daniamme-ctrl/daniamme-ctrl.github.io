@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti Scrolling — Conciencia Digital</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #222222;
+      --accent: #ff7a18;
+      --muted: #555555;
+      --section-gap: 100px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3 {
+      color: var(--text);
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      opacity: 0.8;
+    }
+
+    section {
+      padding: var(--section-gap) 10%;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      border-bottom: 1px solid #ddd;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 10%;
+      z-index: 10;
+      backdrop-filter: blur(6px);
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      color: var(--accent);
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 100vh;
+    }
+
+    .hero-card {
+      flex: 1 1 55%;
+      padding-right: 2rem;
+    }
+
+    .side {
+      flex: 1 1 35%;
+      background: #f7f7f7;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .cta-row {
+      margin-top: 30px;
+    }
+
+    .btn {
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+      margin-right: 15px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-outline {
+      border: 2px solid var(--accent);
+      color: var(--accent);
+    }
+
+    blockquote {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 1.6rem;
+      text-align: center;
+      color: var(--accent);
+      margin: 0 0 1.5rem 0;
+      opacity: 0;
+      transform: translateY(15px);
+      animation: fadeInQuote 2s ease forwards;
+      animation-delay: 0.5s;
+    }
+
+    @keyframes fadeInQuote {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+        text-shadow: 0 0 15px rgba(255, 122, 24, 0.2);
+      }
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      color: var(--muted);
+      background: #f9f9f9;
+      border-top: 1px solid #eee;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Anti Scrolling</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#adiccion">Adicción</a>
+      <a href="#importancia">Importancia</a>
+      <a href="#plan">Plan</a>
+      <a href="#cartel">Cartel</a>
+
+
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-card">
+      <blockquote>“Desconectarte del mundo digital, es volver a conectarte contigo mismo.”</blockquote>
+
+      <span class="eyebrow"><strong>¿Qué es Anti Scrolling?</strong></span>
+      <h2>Somos una organización dedicada a concientizar a las nuevas generaciones.</h2>
+      <p>
+        Somos una organización creada, a fin de concientizar a las nuevas generaciones a saber <strong>controlar las redes sociales</strong> y que estas no las controlen a ellos, al mismo tiempo, nos preocupamos por la salud y las posibles repercusiones que la adicción a una red social puede generar, es por ello que también tenemos como fin promover la apreciación de lo exterior, del mundo real y no sólo dedicar tiempo a lo digital.
+
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#plan">Ver plan de intervención</a>
+        <a class="btn btn-outline" href="#adiccion">¿Qué es la adicción?</a>
+      </div>
+
+      <div style="margin-top:18px;color:var(--muted);font-size:0.95rem">
+        <strong>Nuestra misión:</strong> Promover el <strong>equilibrio</strong> entre la vida digital y la vida real, reduciendo riesgos de dependencia en jóvenes.
+      </div>
+    </div>
+
+    <aside class="side" aria-label="Información rápida">
+      <h3>¿En qué nos enfocamos?</h3>
+      <p>Conciencia, salud mental, actividades reales y educación sobre uso responsable de tecnología.</p><br>
+
+      <div class="meta">
+        <div><strong>Educación</strong><br><span class="small">Talleres y pláticas</span></div><br<
+        <div><strong>Experiencias</strong><br><span class="small">Eventos fuera de línea</span></div>
+      </div>
+    </aside>
+  
+  </section>
+  <section id="adiccion">
+    <h2 class="section-title">¿Qué es la adicción a las redes sociales?</h2>
+    <div class="content">
+      <p>
+        Es aquella <strong>necesidad</strong> constante de revisar tu teléfono o estar conectad@ en redes como Instagram, TikTok, Facebook o X (Twitter), aunque no tengas un motivo real, solo “por si las moscas”. Con el tiempo, el cerebro se acostumbra a recibir <strong>pequeñas dosis de placer</strong> (dopamina) con cada <i>“me gusta”</i>, mensaje o notificación, y eso genera dependencia; ¿cuántas veces no has contado los likes de tu <i>“story”</i>?, generando así, una cierta obsesión que inclusive es inconsciente por constantemente estar horas frente a una pantalla digital para revisar tu “vida social” en las redes sociales, que se sentirán como minutos, pero prácticamente es todo tu día ahí. ¿De cuantos días es tu <i>“racha”</i> con tu bestie? Esto no es mencionado por el típico “deja de verlo”, entendemos que es una herramienta inclusive necesaria pero debemos considerar posibles <strong>consecuencias</strong> como la falta de concentración y bajo rendimiento escolar, sí, materias complejas siendo aún más complejas, ¡qué pesadilla!
+      </p>
+    </div>
+  </section>
+
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/bYNgjNaBssQ?si=lhverqUwABqw0q5d" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+
+  <section id="importancia">
+    <h2 class="section-title">¿Por qué es importante intervenir en dicha adicción?</h2>
+    <div class="content">
+      <p>
+        <strong>Por la salud mental:</strong> El uso excesivo del celular afecta el equilibrio emocional y puede causar estrés o dependencia.<br> <strong>Por el tiempo perdido:</strong> Pasar muchas horas en redes resta tiempo a actividades más productivas, como estudiar, hacer ejercicio o convivir.<br> <strong>Por las relaciones personales:</strong> Estar más conectado al celular que a las personas cercanas puede generar distancia y problemas de comunicación, aunque se sabe que a veces la relación con la familia no es la mejor, desperdiciar buenos tiempos en convivencia sana puede afectar en el futuro.<br> <strong>Por el desarrollo personal:</strong> Aprender a controlar el uso del celular ayuda a tener autocontrol, disciplina y bienestar. Lo cual es fundamental para los desafíos de la vida en general.
+      </p>
+    </div>
+  </section>
+
+  <section id="plan">
+    <h2 class="section-title">Plan de intervención</h2>
+    <div class="content">
+      <p>
+        Nuestro plan de intervención busca <i>fomentar la desconexión de las redes sociales</i> en los jóvenes mediante la creación de espacios recreativos que promuevan la convivencia, el conocimiento del mundo real y la oportunidad de vivir experiencias auténticas fuera de la tecnología. Estos espacios estarán diseñados para incentivar la <strong>creatividad</strong>, la <strong>interacción humana</strong> y el <strong>aprendizaje práctico</strong>. La <i>arquitectura</i> se encargará de crear entornos atractivos, funcionales y sostenibles que inviten a la participación activa. La <i>administración de empresas</i> gestionará los recursos, la organización y la operatividad del proyecto, garantizando su continuidad. La <i>producción musical</i> aportará ambientes sonoros y actividades que estimulen la expresión artística y el bienestar emocional. La <i>animación</i> difundirá el mensaje del proyecto de forma visual, innovadora y llamativa, especialmente entre los jóvenes. Y la <i>mecatrónica</i> participará en el desarrollo de aplicaciones y herramientas interactivas que promuevan hábitos de desconexión y uso consciente de la tecnología.
+      </p>
+<br>
+<br>
+
+<center><img src= "orientacion.jpg" alt= "Parque recreativo." width= "350" height= "300">
+<img src= "parque.jpg" alt= "Parque recreativo." width= "350" height= "300"></center>
+
+    </div>
+  </section>
+
+<section id="cartel">
+    <h2 class="section-title">Cartel</h2>
+    <div class="content">
+      <p>
+        Este cartel muestra cómo muchos jóvenes se meten tanto en el celular y en las redes sociales que se olvidan del mundo real. La imagen deja ver que, mientras uno está atrapado viendo videos, música y notificaciones, todo lo que pasa alrededor se va “difuminando”, como si dejara de existir. La figura oscura que sale del dispositivo representa esa adicción que te absorbe y te quita tiempo, energía y momentos reales. En pocas palabras, el cartel te dice que si te dejas llevar por la pantalla, terminas desconectándote de la vida que sí está pasando frente a ti.
+</p>
+<br>
+<br>
+<center><img src= "helena.jpg" alt= "Cartel." width= "450" height= "490">
+
+    </div>
+  </section>
+
+
+  <footer>
+    © 2025 <strong>Anti Scrolling</strong> — Conciencia Digital
+  </footer>
+
+</body>
+</html>
